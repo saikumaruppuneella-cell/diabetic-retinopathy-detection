@@ -1,0 +1,15 @@
+Test accuracy: 0.456
+Quadratic weighted kappa: 0.538
+Yes/No DR accuracy: 0.767
+
+                  precision    recall  f1-score   support
+
+           No DR       0.69      0.53      0.60        34
+            Mild       0.33      0.20      0.25         5
+        Moderate       0.41      0.62      0.49        32
+          Severe       0.33      0.32      0.32        19
+Proliferative DR       0.29      0.15      0.20        13
+
+        accuracy                           0.46       103
+       macro avg       0.41      0.36      0.37       103
+    weighted avg       0.47      0.46      0.45       103

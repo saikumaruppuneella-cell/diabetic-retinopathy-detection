@@ -1,0 +1,11 @@
+tensorflow>=2.18
+opencv-python-headless
+scikit-learn
+pandas
+numpy<2.6
+matplotlib
+PyWavelets
+joblib
+datasets
+pillow
+
